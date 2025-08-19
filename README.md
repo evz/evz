@@ -17,7 +17,6 @@ Currently contributing to a cross-functional reliability effort at Calendly: str
   - [Convolutional Neural Networks in TensorFlow](https://www.coursera.org/learn/convolutional-neural-networks-tensorflow)
   - [Natural Language Processing in TensorFlow](https://www.coursera.org/learn/natural-language-processing-tensorflow)
   - [Sequences, Time Series & Prediction](https://www.coursera.org/learn/tensorflow-sequences-time-series-and-prediction)
-*Dates completed: Sep–Nov 2024*
 
 
 **Stack:** Python • Ruby • Postgres • Kafka • Kubernetes • AWS/GCP • Terraform/CDK • OpenSearch
